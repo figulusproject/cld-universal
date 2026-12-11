@@ -35,7 +35,7 @@
     "README.md"
   ],
   "dependencies": {
-    "glob": "^12",
+    "glob": "^15",
     "node-addon-api": "^2.0.0",
     "underscore": "^1.13.7"
   },
